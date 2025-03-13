@@ -25,20 +25,12 @@
 
 <table>
     <tr>
-        <td>DeepSeek
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/DeepSeek_0.0.1_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/DeepSeek_0.0.1_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/DeepSeek_0.0.1_amd64.deb">Linux(x64)</a>
-        </td>
-        <td>X (Twitter)
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Twitter/Twitter_0.0.1_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Twitter/Twitter_0.0.1_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Twitter/twitter_0.0.1_amd64.deb">Linux(x64)</a>
-        </td>
+        <td>AI站点合集</td>
+        <td>视频站点</td>
     </tr>
     <tr>
-        <td><img src=https://sjj1024.github.io/PakePlus/deepseek.png width=600/></td>
-        <td><img src=https://sjj1024.github.io/PakePlus/xtwitter.png width=600/></td>
+        <td><img src=https://github.com/user-attachments/assets/5435c62a-9b5f-4695-8f90-7bf0682fc103 width=600/></td>
+        <td><img src=https://github.com/user-attachments/assets/6f289896-4aca-40ee-a590-86895f7d1a3e width=600/></td>
     </tr>
     <tr>
         <td>YouTube
