@@ -33,36 +33,11 @@
         <td><img src=https://github.com/user-attachments/assets/6f289896-4aca-40ee-a590-86895f7d1a3e width=600/></td>
     </tr>
     <tr>
-        <td>YouTube
-            <a href="https://github.com/codegirle/PakePlus/releases/download/YouTube/YouTube_0.0.2_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/YouTube/YouTube_0.0.2_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/YouTube/you-tube_0.0.2_amd64.deb">Linux(x64)</a>
-        </td>
-        <td>小红书(Red Book)
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/_0.0.1_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/_0.0.1_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/Sjj1024/PakePlus/releases/download/OtherFiles/_0.0.1_amd64.deb">Linux(x64)</a>
-        </td>
+        <td>设计类站点</td>
+        <td>社交类站点</td>
     </tr>
     <tr>
-        <td><img src=https://sjj1024.github.io/PakePlus/youtube.png width=600/></td>
-        <td><img src=https://sjj1024.github.io/PakePlus/hongshu.png width=600/></td>
-    </tr>
-        <tr>
-        <td>Tiktok
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Tiktok/Tiktok_0.0.2_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Tiktok/Tiktok_0.0.2_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Tiktok/tiktok_0.0.2_amd64.deb">Linux(x64)</a>
-        </td>
-        <td>抖音
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Douyin/Douyin_0.0.2_aarch64.dmg">Mac(Arm)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Douyin/Douyin_0.0.2_x64-setup.exe">Windows(x64)</a>
-            <a href="https://github.com/codegirle/PakePlus/releases/download/Douyin/douyin_0.0.2_amd64.deb">Linux(x64)</a>
-        </td>
-    </tr>
-    <tr>
-        <td><img src=https://sjj1024.github.io/PakePlus/tiktok.png width=600/></td>
-        <td><img src=https://sjj1024.github.io/PakePlus/douyin.png width=600/></td>
+        <td><img src=https://github.com/user-attachments/assets/6a79bbea-e2eb-4be3-bdf6-032fe4a9af82 width=600/></td>
+        <td><img src=https://github.com/user-attachments/assets/9dcbe414-b84f-452e-8a0e-51265aae6166 width=600/></td>
     </tr>
 </table>
-
