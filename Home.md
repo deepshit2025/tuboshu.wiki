@@ -21,7 +21,7 @@
 - 📊 数据分析师：常驻Notion/Airtable等工具
 - 🎮 普通用户：打造个性化的网页应用中心
 
-## Popular Packages
+## 🖼 界面预览
 
 <img src=https://sjj1024.github.io/PakePlus/preview.webp  width=1920/>
 
