@@ -23,10 +23,6 @@
 
 ## 🖼 界面预览
 
-<img src=https://sjj1024.github.io/PakePlus/preview.webp  width=1920/>
-
-PakePlus supports installation packages for both ARM and Intel architectures. Most popular program installation packages only include the ARM architecture for macOS and the Intel architecture for Windows. If you need installation packages for additional architectures, please use PakePlus to compile the required package separately.
-
 <table>
     <tr>
         <td>DeepSeek
